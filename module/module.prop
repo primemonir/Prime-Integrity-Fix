@@ -1,0 +1,9 @@
+id=tricky_store
+name=Prime Integrity Fix
+version=v1.0.0
+versionCode=2000
+author=Prime Monir
+description=Strong Play Integrity in one drop-in module. TEE-Simulator-RS + PlayIntegrityFork, auto-refreshed. Tap Action. By Prime Monir.
+updateJson=https://raw.githubusercontent.com/primemonir/Prime-Integrity-Fix/main/update.json
+support=https://t.me/Primemonir
+banner=banner.png
